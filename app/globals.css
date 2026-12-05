@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { background:#F8F4EF; color:#35271D; font-family: "Circular Std", "Circular", "Inter", Arial, sans-serif; }
+h1,h2,h3 { letter-spacing:-.03em; }
+.shell { max-width:1280px; margin:auto; padding:0 24px; }
+.btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 20px; border-radius:10px; background:#50301D; color:white; font-weight:600; transition:.2s; }
+.btn:hover { background:#79471F; }
+.btn-outline { border:1px solid #50301D; color:#50301D; background:transparent; }
+.input { width:100%; padding:12px 14px; border:1px solid #d9d9d1; border-radius:9px; background:white; outline-color:#CD935B; }
+.card { border:1px solid #e8e6dc; border-radius:16px; background:white; overflow:hidden; box-shadow:0 8px 22px #123d3210; }
+.pill { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:#8c663a; background:#f4ebd8; border-radius:100px; padding:6px 10px; }
+
+/* CCAPAC typography: Circular Std is used when installed or supplied locally. */
+@layer base {
+  h1, h2, h3, h4, h5, h6 { font-family: Poppins, Arial, sans-serif; }
+  input, select, textarea, button { font-family: inherit; }
+  input, select, textarea { color: #35271D; }
+  input::placeholder, textarea::placeholder { color: #706154; opacity: 1; }
+}
+:focus-visible { outline: 2px solid #9A602F; outline-offset: 3px; }
